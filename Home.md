@@ -8,8 +8,8 @@ To create a Wiki page, you will need to have a Github account and a repository b
 3. Create a new repository by clicking the "+" button > "New Repository". Fill in the name of the repository that you like and submit. Make sure you set the repository as "Public" if you are using a free account.
 4. Your new repository has been successfully created.
 
-
 ## Creating Wiki Page
+To create a new Wiki page, find the "Wiki" menu on the navigation bar at the top and click.
 ### Create Header
 ### Create Table
 ### Insert Images
