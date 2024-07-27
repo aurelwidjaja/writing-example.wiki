@@ -12,8 +12,8 @@ To create a Wiki page, you will need to have a Github account and a repository b
 1. To create a new Wiki page, click the "Wiki" menu on the navigation bar at the top.
 2. Click on "Create New Page" and you will be directed to the editing mode.
 3. The section "Write" is the place where you can work on the creation of the page. The section "Preview" will show you the expected result. You can start writing in the provided box.
-4. Your work will not be published unless you click on the "Save Page" to submit the result.
+4. Click on the "Save Page" to submit your work. 
 
-Note: Going back and forth between the "Write" and "Preview" tab won't affect the previously published page; the "Preview" tab will just be updated according to the changes that you temporarily made under the "Write" tab.
+Note: Going back and forth between the "Write" and "Preview" tab won't affect the previously published page; the "Preview" tab will just be updated according to the changes that you temporarily made under the "Write" tab. Your work will not be published unless you click on the "Save Page".
 
 
