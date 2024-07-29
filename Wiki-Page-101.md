@@ -1,6 +1,13 @@
 # Welcome
 This page is created to give step-by-step guidance on creating a Wiki page in Github for dummies using Markdown. Let's learn it together and master it in a very simple way!
 
+## Table of Contents
+1. [Prerequisite](#prerequisite)
+2. [Creating Wiki Page](#creating-wiki-page)
+   * [Adding Images](#adding-images)
+   * [Adding Table](#adding-images)
+   * [Adding Table of Contents](#adding-table-of-contents)
+
 ## Prerequisite
 To create a Wiki page, you will need to have a **Github account** and a **repository** being ready. Here are the steps to create one:
 1. To start, create a Github account of your own by registering via email. 
@@ -45,17 +52,30 @@ To add table, you will need to use below Markdown syntax as there is no automati
 * Adjust the column accordingly; if there are only two columns, simply delete the " col3 |" and anything below it. For example:
 > <img width="231" alt="Screenshot 2024-07-29 at 13 24 45" src="https://github.com/user-attachments/assets/921e8e65-7f11-4119-b7a9-3b331f9ece6b">
 * Change the text inside to your desired content. The table will also be automatically formatted as shown below:
-<img width="335" alt="Screenshot 2024-07-29 at 13 29 26" src="https://github.com/user-attachments/assets/3b007bad-202d-4c4a-bfd0-da59983f5984">
+<img width="332" alt="Screenshot 2024-07-29 at 13 32 45" src="https://github.com/user-attachments/assets/db29dc77-beb6-4a2f-8444-66ddd1c13f69">
 
 | No. | Full Name | Nickname | Age |
 --- | --- | --- | ---
 | 1 | Jonathan Smith | John | 30 |
 | 2 | Jennifer Lopez| Jennifer | 30 |
 | 3 | Cynthia Kim | Cynthia | 31 |
+| 4 | Edward Cullen | Edward | 28 |
+| 5 | Harry Li | Harry | 32 |
 
 ***
 
-### Adding Youtube video
+### Adding Table of Contents
+To add table of content, use this syntax:
+
+> <img width="384" alt="Screenshot 2024-07-29 at 13 35 33" src="https://github.com/user-attachments/assets/809fc108-c845-4abc-a773-4fe17d48e4c9">
+
+* Fill in the [ ] bracket with the title of your header.
+* Fill in the ( ) bracket with the fragment identifier to indicate the specific section in the page.
+   * You can simply identify this by taking the last part from the url of the section. For example, the section "[Adding Table of Contents]" has the url of https://github.com/aurelwidjaja/writing-example/wiki/Wiki-Page-101/_edit#adding-table-of-contents 
+   * Take the last part starting from the hashtag symbol, which is "(#adding-table-of-contents)"
+* Do not forget that the fragment identifier needs to be separated with "-" (dash) as seen as below: 
+> <img width="520" alt="Screenshot 2024-07-29 at 13 56 06" src="https://github.com/user-attachments/assets/32f75894-dced-4baf-9521-726034442fdf">
+
 
 
 
